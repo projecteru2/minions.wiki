@@ -1,0 +1,5 @@
+* [Home](//github.com/projecteru2/minions/wiki)
+* [Introduction](//github.com/projecteru2/minions/wiki/Introduction)
+* [Install](//github.com/projecteru2/minions/wiki/Install)
+* [Quick Start](//github.com/projecteru2/minions/wiki/Quick-Start)
+* [Details](//github.com/projecteru2/minions/wiki/Details)
